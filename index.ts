@@ -7,7 +7,9 @@ import {
 } from "node:fs/promises";
 import path, { basename, dirname, join, resolve } from "node:path";
 import { argv } from "node:process";
+
 import Bun, { $ } from "bun";
+
 import { dir_index, walkDir } from "./tools/dir_index";
 import { generateGallery } from "./tools/gallery_generator";
 import {
@@ -125,7 +127,9 @@ async function moveData() {
 			sFile.json().then(async (json) => {
 				const result = strip(json);
 				await ensureDir(dirname(destFile));
-				await write(destFile, JSON.stringify(result), { encoding: "utf-8" });
+				await write(destFile, JSON.stringify(result), {
+					encoding: "utf-8",
+				});
 			}),
 		);
 	}
@@ -164,9 +168,9 @@ async function optimizeData() {
 				const hasChip = oldDevice.tags.includes("HasChip");
 
 				// Логика, которую можно вставить в девайс
-				const deviceLogics: { name: string; permissions: string[] }[] = [];
-				// biome-ignore lint/correctness/noUnsafeOptionalChaining: 1
-				for (const logic of oldDevice?.LogicInsert) {
+				const deviceLogics: { name: string; permissions: string[] }[] =
+					[];
+				for (const logic of oldDevice.LogicInsert) {
 					const logicName = stripTags(logic.LogicName);
 					const permissions = logic.LogicAccessTypes.split(" ");
 					deviceLogics.push({ name: logicName, permissions });
@@ -183,7 +187,8 @@ async function optimizeData() {
 				const slotLogic: Record<number, string[]> = {};
 				oldDevice?.LogicSlotInsert?.forEach((sl) => {
 					const logicName = stripTags(sl.LogicName);
-					const slotIndices = sl.LogicAccessTypes.split(", ").map(Number);
+					const slotIndices =
+						sl.LogicAccessTypes.split(", ").map(Number);
 					for (const index of slotIndices) {
 						if (!slotLogic[index]) slotLogic[index] = [];
 						slotLogic[index].push(logicName);
@@ -196,7 +201,9 @@ async function optimizeData() {
 					const slotIndex = Number(slot.SlotIndex);
 
 					if (slot.image) {
-						devices.images[`SlotType.${slotType}`] = findImage(slot.image);
+						devices.images[`SlotType.${slotType}`] = findImage(
+							slot.image,
+						);
 					}
 
 					slots.push({
@@ -263,7 +270,9 @@ async function optimizeData() {
 				oldDevice.FoundInOre.forEach((item) => {
 					const name = stripTags(item.NameOfThing);
 
-					const itemData = entries.find(([, dev]) => dev.Title === name);
+					const itemData = entries.find(
+						([, dev]) => dev.Title === name,
+					);
 					if (!itemData) return;
 					const [, found] = itemData;
 
@@ -306,9 +315,17 @@ async function optimizeData() {
 			devices.data.sort((a, b) => a.Key.localeCompare(b.Key));
 			items.data.sort((a, b) => a.Key.localeCompare(b.Key));
 
-			await writeFile("devices.json", join(DIST_LANG_DIR, langDir), devices);
+			await writeFile(
+				"devices.json",
+				join(DIST_LANG_DIR, langDir),
+				devices,
+			);
 			await writeFile("items.json", join(DIST_LANG_DIR, langDir), items);
-			await writeFile("reagents.json", join(DIST_LANG_DIR, langDir), reagents);
+			await writeFile(
+				"reagents.json",
+				join(DIST_LANG_DIR, langDir),
+				reagents,
+			);
 			await writeFile(
 				"logics.json",
 				join(DIST_LANG_DIR, langDir),
@@ -379,7 +396,9 @@ if (!argv.includes("--dev")) {
 	BUILD_TASKS.push(optimizeImages().then(() => moveImages()));
 } else {
 	BUILD_TASKS.push(
-		copyDir(join(SRC_DIR, "images"), DIST_IMAGES_DIR).then(() => moveImages()),
+		copyDir(join(SRC_DIR, "images"), DIST_IMAGES_DIR).then(() =>
+			moveImages(),
+		),
 	);
 }
 BUILD_TASKS.push(copyTags());
@@ -400,8 +419,7 @@ function findImage(fileName: string | null): string | null {
 	return `/${urlJoin("images", firstLetter, secondLetter, fileName)}`;
 }
 
-// biome-ignore lint/complexity/noBannedTypes: 1
-async function writeFile(file: string, dir: string, content?: {}) {
+async function writeFile(file: string, dir: string, content?: unknown) {
 	await ensureDir(dir);
 	return write(join(dir, file), JSON.stringify(content), {
 		encoding: "utf-8",
@@ -423,7 +441,9 @@ async function moveFile(file: string, dir: string, newName?: string) {
 		) {
 			try {
 				await rm(dest, { force: true });
-			} catch {}
+			} catch {
+				// Следующая попытка rename обработает оставшуюся ошибку.
+			}
 			try {
 				await rename(file, dest);
 			} catch {

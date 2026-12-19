@@ -1,5 +1,6 @@
 import { readdir, stat, writeFile } from "node:fs/promises";
 import { join, relative, resolve } from "node:path";
+
 import ejs from "ejs";
 
 export interface GalleryOptions {
@@ -100,7 +101,10 @@ export async function loadDevicesByImage(languagesRoot: string) {
 				if (bucket.byId.has(idStr)) {
 					// Дубликат по id для этой картинки — пропускаем
 					totalDuplicatesById++;
-					duplicatesPerImage.set(key, (duplicatesPerImage.get(key) || 0) + 1);
+					duplicatesPerImage.set(
+						key,
+						(duplicatesPerImage.get(key) || 0) + 1,
+					);
 				} else {
 					// Сохраняем первый встретившийся (приоритет devices.json, потом items.json)
 					bucket.byId.set(idStr, entry);

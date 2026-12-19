@@ -1,63 +1,63 @@
 name: Build
 
 on:
-  push:
-    branches: ["main"]
-    paths:
-      - "**"
-      - "!LICENSE"
-      - "!README.md"
-      - "!.gitattributes"
-      - "!.gitignore"
-      - "!.prettierignore"
-      - "!.editorconfig"
-      - "!.vscode"
-      - "!.idea"
-      - "!package.json"
-      - "!bun.lockb"
-      - "!**.log"
+    push:
+        branches: ["main"]
+        paths:
+            - "**"
+            - "!LICENSE"
+            - "!README.md"
+            - "!.gitattributes"
+            - "!.gitignore"
+            - "!.prettierignore"
+            - "!.editorconfig"
+            - "!.vscode"
+            - "!.idea"
+            - "!package.json"
+            - "!bun.lockb"
+            - "!**.log"
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+    contents: read
+    pages: write
+    id-token: write
 
 # Allow one concurrent deployment per branch
 concurrency:
-  group: "pages-${{ github.ref_name }}"
-  cancel-in-progress: true
+    group: "pages-${{ github.ref_name }}"
+    cancel-in-progress: true
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
+    build:
+        runs-on: ubuntu-latest
 
-    steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
+        steps:
+            - name: Checkout repo
+              uses: actions/checkout@v4
 
-      - name: Configure git user
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            - name: Configure git user
+              run: |
+                  git config --global user.name "github-actions[bot]"
+                  git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Install bun
-        uses: oven-sh/setup-bun@v2
-        with:
-          bun-version: latest
+            - name: Install bun
+              uses: oven-sh/setup-bun@v2
+              with:
+                  bun-version: latest
 
-      - name: Install dependencies
-        run: bun install --frozen-lockfile
+            - name: Install dependencies
+              run: bun install --frozen-lockfile
 
-      - name: Build
-        run: bun run build
+            - name: Build
+              run: bun run build
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
+            - name: Setup Pages
+              uses: actions/configure-pages@v5
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: "./dist"
+            - name: Upload artifact
+              uses: actions/upload-pages-artifact@v3
+              with:
+                  path: "./dist"
 
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+            - name: Deploy to GitHub Pages
+              id: deployment
+              uses: actions/deploy-pages@v4

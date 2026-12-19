@@ -2,7 +2,6 @@
 	"name": "wiki_data",
 	"module": "index.ts",
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.11",
 		"@types/bun": "latest",
 		"@types/node": "^24.19.5"
 	},
@@ -10,8 +9,12 @@
 		"typescript": "^5.4.5"
 	},
 	"scripts": {
-		"format": "bunx --bun biome format --write",
-		"fix": "bunx --bun biome check --write --unsafe",
+		"check": "bun check --no-script",
+		"lint": "bun lint --no-script",
+		"fmt": "bun fmt --no-script",
+		"format": "bun fmt --no-script",
+		"format:check": "bun fmt --no-script --check",
+		"fix": "bun lint --no-script --fix && bun fmt --no-script",
 		"build": "bun index.ts",
 		"dev": "bun index.ts --dev"
 	},

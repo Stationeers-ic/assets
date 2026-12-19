@@ -18709,7 +18709,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemBatteryCell",
-		"tags": ["Battery", "HasImage", "HasLogic", "HasMode", "HasPrefab", "Item"]
+		"tags": [
+			"Battery",
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"Item"
+		]
 	},
 	"ItemBatteryCellLarge": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -18834,7 +18841,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemBatteryCellLarge",
-		"tags": ["Battery", "HasImage", "HasLogic", "HasMode", "HasPrefab", "Item"]
+		"tags": [
+			"Battery",
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"Item"
+		]
 	},
 	"ItemBatteryCellNuclear": {
 		"AutoIgnitionText": "373 K (100<sup>o</sup>C)",
@@ -18959,7 +18973,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemBatteryCellNuclear",
-		"tags": ["Battery", "HasImage", "HasLogic", "HasMode", "HasPrefab", "Item"]
+		"tags": [
+			"Battery",
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"Item"
+		]
 	},
 	"ItemBatteryCharger": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -28481,7 +28502,14 @@
 		"UsedIn": [],
 		"Volume": "10L",
 		"prefab": "ItemEmergencyEvaSuit",
-		"tags": ["HasImage", "HasPrefab", "HasSlot", "HasVolume", "Item", "Suit"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"HasSlot",
+			"HasVolume",
+			"Item",
+			"Suit"
+		]
 	},
 	"ItemEmergencyPickaxe": {
 		"AutoIgnitionText": "523 K (250<sup>o</sup>C)",
@@ -28868,7 +28896,14 @@
 		"UsedIn": [],
 		"Volume": "3L",
 		"prefab": "ItemEmergencySpaceHelmet",
-		"tags": ["HasImage", "HasLogic", "HasPrefab", "HasVolume", "Helmet", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasPrefab",
+			"HasVolume",
+			"Helmet",
+			"Item"
+		]
 	},
 	"ItemEmergencySuppliesBox": {
 		"AutoIgnitionText": "",
@@ -29468,7 +29503,14 @@
 		"UsedIn": [],
 		"Volume": "10L",
 		"prefab": "ItemEvaSuit",
-		"tags": ["HasImage", "HasPrefab", "HasSlot", "HasVolume", "Item", "Suit"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"HasSlot",
+			"HasVolume",
+			"Item",
+			"Suit"
+		]
 	},
 	"ItemExplosive": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -39363,7 +39405,14 @@
 		"UsedIn": [],
 		"Volume": "3L",
 		"prefab": "ItemHardsuitHelmet",
-		"tags": ["HasImage", "HasLogic", "HasPrefab", "HasVolume", "Helmet", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasPrefab",
+			"HasVolume",
+			"Helmet",
+			"Item"
+		]
 	},
 	"ItemHastelloyIngot": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -41723,7 +41772,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitAIMeE",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitAccessBridge": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -41821,7 +41877,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitAccessBridge",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitAdvancedComposter": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -42091,7 +42154,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitAdvancedPackagingMachine",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitAirlock": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -42289,7 +42359,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitAirlockGate",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitArcFurnace": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -42589,7 +42666,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitAutoMinerSmall",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitAutolathe": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -42769,7 +42853,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitAutomatedOven",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitBasket": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -43039,7 +43130,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitBatteryLarge",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitBeacon": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -43129,7 +43227,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitBeacon",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitBeds": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -43225,7 +43330,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitBeds",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitBlastDoor": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -43315,7 +43427,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitBlastDoor",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCentrifuge": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -43555,7 +43674,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitChairs",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitChute": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -43719,7 +43845,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitChute",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitChuteUmbilical": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -43821,7 +43954,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitChuteUmbilical",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCombustionDeepMiner": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -43911,7 +44051,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCombustionDeepMiner",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCompositeCladding": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -44103,7 +44250,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCompositeCladding",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCompositeFloorGrating": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -44229,7 +44383,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCompositeFloorGrating",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitComputer": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -44469,7 +44630,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitConsole",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCrate": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -44559,7 +44727,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCrate",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCrateMkII": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -44649,7 +44824,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCrateMkII",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCrateMount": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -44739,7 +44921,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCrateMount",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCrewModule": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -44835,7 +45024,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCrewModule",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCrewModuleChair": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -44925,7 +45121,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCrewModuleChair",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCrewModuleElectronics": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -45015,7 +45218,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCrewModuleElectronics",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCrewModuleScreen": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -45105,7 +45315,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCrewModuleScreen",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitCryoTube": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -45201,7 +45418,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitCryoTube",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDeepMiner": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -45291,7 +45515,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDeepMiner",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDockingPort": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -45479,7 +45710,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDoor",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDrinkingFountain": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -45569,7 +45807,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDrinkingFountain",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicAFrameStripes": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -45659,7 +45904,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicAFrameStripes",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicAFrameWIP1": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -45749,7 +46001,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicAFrameWIP1",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicBarrier": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -45839,7 +46098,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicBarrier",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicCanister": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -45929,7 +46195,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicCanister",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicChannelizer": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -46019,7 +46292,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicChannelizer",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicGasTankAdvanced": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -46109,7 +46389,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicGasTankAdvanced",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicGenerator": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -46199,7 +46486,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicGenerator",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicHydroponics": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -46289,7 +46583,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicHydroponics",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicLiquidCanister": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -46379,7 +46680,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicLiquidCanister",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicMKIILiquidCanister": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -46469,7 +46777,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicMKIILiquidCanister",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitDynamicWorkCone": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -46559,7 +46874,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitDynamicWorkCone",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitElectricUmbilical": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -46661,7 +46983,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitElectricUmbilical",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitElectronicsPrinter": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -46859,7 +47188,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitElevator",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitEvaporationChamber": {
 		"AutoIgnitionText": "",
@@ -46955,7 +47291,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitEvaporationChamber",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitFlagODA": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -47059,7 +47402,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitFlagODA",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitForge": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -47149,7 +47499,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitForge",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitFridgeBig": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -47239,7 +47596,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitFridgeBig",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitFridgeSmall": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -47329,7 +47693,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitFridgeSmall",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitFurnace": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -47646,7 +48017,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitFuselage",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitFuselageTypeA": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -47787,7 +48165,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitFuselageTypeA",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitFuselageTypeB": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -47922,7 +48307,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitFuselageTypeB",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitFuselageTypeC": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -48069,7 +48461,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitFuselageTypeC",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitFuselageTypeD": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -48216,7 +48615,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitFuselageTypeD",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitFuselageTypeE": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -48315,7 +48721,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitFuselageTypeE",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitGasGenerator": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -48507,7 +48920,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitGasUmbilical",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitGovernedGasRocketEngine": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -48597,7 +49017,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitGovernedGasRocketEngine",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitGroundTelescope": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -48687,7 +49114,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitGroundTelescope",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitGrowLight": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -48777,7 +49211,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitGrowLight",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitHarvie": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -48873,7 +49314,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitHarvie",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitHorizontalAutoMiner": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -48963,7 +49411,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitHorizontalAutoMiner",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitHydraulicPipeBender": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -49134,7 +49589,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitHydroponicAutomated",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitHydroponicStation": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -49224,7 +49686,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitHydroponicStation",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitIceCrusher": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -49314,7 +49783,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitIceCrusher",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitInsulatedLiquidPipe": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -49464,7 +49940,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitInsulatedLiquidPipe",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitInsulatedPipe": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -49614,7 +50097,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitInsulatedPipe",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitInsulatedPipeUtility": {
 		"AutoIgnitionText": "",
@@ -49716,7 +50206,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitInsulatedPipeUtility",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitInsulatedPipeUtilityLiquid": {
 		"AutoIgnitionText": "",
@@ -49818,7 +50315,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitInsulatedPipeUtilityLiquid",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitInteriorDoors": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -49926,7 +50430,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitInteriorDoors",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLadder": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -50022,7 +50533,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLadder",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLandingPadAtmos": {
 		"AutoIgnitionText": "",
@@ -50280,7 +50798,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLandingPadBasic",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLandingPadWaypoint": {
 		"AutoIgnitionText": "",
@@ -50514,7 +51039,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLargeDirectHeatExchanger",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLargeExtendableRadiator": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -50604,7 +51136,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLargeExtendableRadiator",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLargePayloadBay": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -50694,7 +51233,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLargePayloadBay",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLargeSatelliteDish": {
 		"AutoIgnitionText": "",
@@ -50784,7 +51330,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLargeSatelliteDish",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLarreDockAtmos": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -50874,7 +51427,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLarreDockAtmos",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLarreDockBypass": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -50964,7 +51524,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLarreDockBypass",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLarreDockCargo": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -51054,7 +51621,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLarreDockCargo",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLarreDockCollector": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -51144,7 +51718,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLarreDockCollector",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLarreDockHydroponics": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -51234,7 +51815,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLarreDockHydroponics",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLaunchMount": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -51324,7 +51912,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLaunchMount",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLaunchMountOrbital": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -51414,7 +52009,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLaunchMountOrbital",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLaunchTower": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -51504,7 +52106,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLaunchTower",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLinearRail": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -51636,7 +52245,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLinearRail",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLiquidFiltration": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -51726,7 +52342,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLiquidFiltration",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLiquidRegulator": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -51822,7 +52445,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLiquidRegulator",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLiquidTank": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -51918,7 +52548,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLiquidTank",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLiquidTankInsulated": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -52014,7 +52651,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLiquidTankInsulated",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLiquidTurboVolumePump": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -52104,7 +52748,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLiquidTurboVolumePump",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLiquidUmbilical": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -52206,7 +52857,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLiquidUmbilical",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLocker": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -52356,7 +53014,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLocker",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLogicCircuit": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -52452,7 +53117,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLogicCircuit",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLogicInputOutput": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -52590,7 +53262,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLogicInputOutput",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLogicMemory": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -52686,7 +53365,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLogicMemory",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLogicProcessor": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -52812,7 +53498,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLogicProcessor",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLogicSwitch": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -52926,7 +53619,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLogicSwitch",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitLogicTransmitter": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -53016,7 +53716,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitLogicTransmitter",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitMusicMachines": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -53220,7 +53927,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitOrbitalLaunchMountPayload",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPassiveLargeRadiatorGas": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -53316,7 +54030,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPassiveLargeRadiatorGas",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPassiveLargeRadiatorLiquid": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -53412,7 +54133,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPassiveLargeRadiatorLiquid",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPassthroughHeatExchanger": {
 		"AutoIgnitionText": "",
@@ -53514,7 +54242,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPassthroughHeatExchanger",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPayloadDeliveryContainer": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -53604,7 +54339,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPayloadDeliveryContainer",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPictureFrame": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -53933,7 +54675,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPipe",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPipeLiquid": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -54083,7 +54832,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPipeLiquid",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPipeOrgan": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -54173,7 +54929,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPipeOrgan",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPipeRadiator": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -54269,7 +55032,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPipeRadiator",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPipeRadiatorLiquid": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -54365,7 +55135,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPipeRadiatorLiquid",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPipeUtility": {
 		"AutoIgnitionText": "",
@@ -54473,7 +55250,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPipeUtility",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPipeUtilityLiquid": {
 		"AutoIgnitionText": "",
@@ -54581,7 +55365,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPipeUtilityLiquid",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPlanter": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -54671,7 +55462,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPlanter",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPortablesConnector": {
 		"AutoIgnitionText": "",
@@ -54761,7 +55559,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPortablesConnector",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPowerPylon": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -54953,7 +55758,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPowerTransmitter",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPowerTransmitterOmni": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -55043,7 +55855,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPowerTransmitterOmni",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPoweredVent": {
 		"AutoIgnitionText": "",
@@ -55139,7 +55958,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPoweredVent",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPressureFedGasEngine": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -55229,7 +56055,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPressureFedGasEngine",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPressureFedGasEngineHeavy": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -55310,7 +56143,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPressureFedGasEngineHeavy",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPressureFedLiquidEngine": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -55400,7 +56240,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPressureFedLiquidEngine",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPressureFedLiquidEngineHeavy": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -55481,7 +56328,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPressureFedLiquidEngineHeavy",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPressurePlate": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -55583,7 +56437,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPressurePlate",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPumpedLiquidEngine": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -55673,7 +56534,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPumpedLiquidEngine",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitPylonMicrowaveOrbital": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -55769,7 +56637,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitPylonMicrowaveOrbital",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRailing": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -55877,7 +56752,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRailing",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRecycler": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -56075,7 +56957,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRegulator",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitReinforcedWindows": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -56189,7 +57078,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitReinforcedWindows",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRespawnPointWallMounted": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -56282,7 +57178,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRespawnPointWallMounted",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRobotArmDoor": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -56372,7 +57275,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRobotArmDoor",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRoboticArm": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -56462,7 +57372,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRoboticArm",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketAtmospherics": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -56558,7 +57475,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketAtmospherics",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketAvionics": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -56648,7 +57572,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketAvionics",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketBattery": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -56744,7 +57675,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketBattery",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketCargoStorage": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -56840,7 +57778,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketCargoStorage",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketCelestialTracker": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -56930,7 +57875,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketCelestialTracker",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketCircuitHousing": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57020,7 +57972,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketCircuitHousing",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketDatalink": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57122,7 +58081,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketDatalink",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketGasFuelTank": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57224,7 +58190,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketGasFuelTank",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketLargePayloadBay": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57314,7 +58287,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketLargePayloadBay",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketLiquidFuelTank": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57416,7 +58396,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketLiquidFuelTank",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketManufactory": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57506,7 +58493,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketManufactory",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketMiner": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57596,7 +58590,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketMiner",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketScanner": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57686,7 +58687,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketScanner",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRocketTransformerSmall": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57776,7 +58784,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRocketTransformerSmall",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitRoverMKI": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57865,7 +58880,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitRoverMKI",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitSDBHopper": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -57961,7 +58983,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitSDBHopper",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitSatelliteDish": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -58255,7 +59284,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitSensor",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitShower": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -58351,7 +59387,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitShower",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitSign": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -58555,7 +59598,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitSleeper",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitSmallDirectHeatExchanger": {
 		"AutoIgnitionText": "",
@@ -58657,7 +59707,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitSmallDirectHeatExchanger",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitSmallSatelliteDish": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -58747,7 +59804,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitSmallSatelliteDish",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitSolarPanel": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -58951,7 +60015,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitSolarPanelBasic",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitSolarPanelBasicReinforced": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -59047,7 +60118,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitSolarPanelBasicReinforced",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitSolarPanelReinforced": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -59155,7 +60233,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitSolarPanelReinforced",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitSolidGenerator": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -59431,7 +60516,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitSpeaker",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitStacker": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -59647,7 +60739,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitStairs",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitStairwell": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -59781,7 +60880,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitStairwell",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitStandardChute": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -59909,7 +61015,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitStandardChute",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitStirlingEngine": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -59999,7 +61112,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitStirlingEngine",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitSuitStorage": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -60281,7 +61401,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitTables",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitTank": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -60377,7 +61504,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitTank",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitTankInsulated": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -60473,7 +61607,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitTankInsulated",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitToilet": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -60563,7 +61704,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitToilet",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitToolManufactory": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -60851,7 +61999,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitTransformerSmall",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitTurboVolumePump": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -60941,7 +62096,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitTurboVolumePump",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitUprightWindTurbine": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -61031,7 +62193,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitUprightWindTurbine",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitVendingMachine": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -61331,7 +62500,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitWall",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitWallArch": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -61457,7 +62633,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitWallArch",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitWallFlat": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -61619,7 +62802,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitWallFlat",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitWallGeometry": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -61727,7 +62917,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitWallGeometry",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitWallIron": {
 		"AutoIgnitionText": "",
@@ -61841,7 +63038,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitWallIron",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitWallPadded": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -62021,7 +63225,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitWallPadded",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitWaterBottleFiller": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -62117,7 +63328,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitWaterBottleFiller",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitWaterPurifier": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -62297,7 +63515,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitWeatherStation",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitWindTurbine": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -62387,7 +63612,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitWindTurbine",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemKitWindowShutter": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -62489,7 +63721,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemKitWindowShutter",
-		"tags": ["HasImage", "HasPrefab", "Item", "Kit", "Paintable", "Stackable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"Item",
+			"Kit",
+			"Paintable",
+			"Stackable"
+		]
 	},
 	"ItemLabeller": {
 		"AutoIgnitionText": "523 K (250<sup>o</sup>C)",
@@ -65293,7 +66532,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemMarineHelmet",
-		"tags": ["HasImage", "HasPrefab", "HasSlot", "Helmet", "Item", "Paintable"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"HasSlot",
+			"Helmet",
+			"Item",
+			"Paintable"
+		]
 	},
 	"ItemMilk": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -66556,7 +67802,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemMiningDrillPneumatic",
-		"tags": ["HasImage", "HasMode", "HasPrefab", "HasSlot", "Item", "Paintable"]
+		"tags": [
+			"HasImage",
+			"HasMode",
+			"HasPrefab",
+			"HasSlot",
+			"Item",
+			"Paintable"
+		]
 	},
 	"ItemMiningPackage": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -79024,7 +80277,14 @@
 		"UsedIn": [],
 		"Volume": "3L",
 		"prefab": "ItemSpaceHelmet",
-		"tags": ["HasImage", "HasLogic", "HasPrefab", "HasVolume", "Helmet", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasPrefab",
+			"HasVolume",
+			"Helmet",
+			"Item"
+		]
 	},
 	"ItemSpaceIce": {
 		"AutoIgnitionText": "",
@@ -87843,7 +89103,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "Landingpad_ArrowPiece",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Paintable"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Paintable"
+		]
 	},
 	"Landingpad_BlankPiece": {
 		"AutoIgnitionText": "",
@@ -87958,7 +89224,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "Landingpad_BlankPiece",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Paintable"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Paintable"
+		]
 	},
 	"Landingpad_CenterPiece01": {
 		"AutoIgnitionText": "",
@@ -88216,7 +89488,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "Landingpad_CrossPiece",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Paintable"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Paintable"
+		]
 	},
 	"Landingpad_DataConnectionPiece": {
 		"AutoIgnitionText": "",
@@ -88653,7 +89931,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "Landingpad_DiagonalPiece01",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Paintable"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Paintable"
+		]
 	},
 	"Landingpad_GasConnectorInwardPiece": {
 		"AutoIgnitionText": "",
@@ -89360,7 +90644,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "Landingpad_GasCylinderTankPiece",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Paintable"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Paintable"
+		]
 	},
 	"Landingpad_GasTankConnectorPiece": {
 		"AutoIgnitionText": "",
@@ -89717,7 +91007,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "Landingpad_LargeTank",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Paintable"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Paintable"
+		]
 	},
 	"Landingpad_LiquidConnectorInwardPiece": {
 		"AutoIgnitionText": "",
@@ -90642,7 +91938,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "Landingpad_StraightPiece01",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Paintable"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Paintable"
+		]
 	},
 	"Landingpad_TaxiPieceCorner": {
 		"AutoIgnitionText": "",
@@ -90757,7 +92059,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "Landingpad_TaxiPieceCorner",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Paintable"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Paintable"
+		]
 	},
 	"Landingpad_TaxiPieceHold": {
 		"AutoIgnitionText": "",
@@ -90872,7 +92180,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "Landingpad_TaxiPieceHold",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Paintable"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Paintable"
+		]
 	},
 	"Landingpad_TaxiPieceStraight": {
 		"AutoIgnitionText": "",
@@ -90987,7 +92301,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "Landingpad_TaxiPieceStraight",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Paintable"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Paintable"
+		]
 	},
 	"Landingpad_ThreshholdPiece": {
 		"AutoIgnitionText": "",

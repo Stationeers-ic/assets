@@ -18636,7 +18636,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemBatteryCell",
-		"tags": ["Battery", "HasImage", "HasLogic", "HasMode", "HasPrefab", "Item"]
+		"tags": [
+			"Battery",
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"Item"
+		]
 	},
 	"ItemBatteryCellLarge": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -18761,7 +18768,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemBatteryCellLarge",
-		"tags": ["Battery", "HasImage", "HasLogic", "HasMode", "HasPrefab", "Item"]
+		"tags": [
+			"Battery",
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"Item"
+		]
 	},
 	"ItemBatteryCellNuclear": {
 		"AutoIgnitionText": "373 K (100<sup>o</sup>C)",
@@ -18886,7 +18900,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemBatteryCellNuclear",
-		"tags": ["Battery", "HasImage", "HasLogic", "HasMode", "HasPrefab", "Item"]
+		"tags": [
+			"Battery",
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"Item"
+		]
 	},
 	"ItemBatteryCharger": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -28380,7 +28401,14 @@
 		"UsedIn": [],
 		"Volume": "10L",
 		"prefab": "ItemEmergencyEvaSuit",
-		"tags": ["HasImage", "HasPrefab", "HasSlot", "HasVolume", "Item", "Suit"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"HasSlot",
+			"HasVolume",
+			"Item",
+			"Suit"
+		]
 	},
 	"ItemEmergencyPickaxe": {
 		"AutoIgnitionText": "523 K (250<sup>o</sup>C)",
@@ -28767,7 +28795,14 @@
 		"UsedIn": [],
 		"Volume": "3L",
 		"prefab": "ItemEmergencySpaceHelmet",
-		"tags": ["HasImage", "HasLogic", "HasPrefab", "HasVolume", "Helmet", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasPrefab",
+			"HasVolume",
+			"Helmet",
+			"Item"
+		]
 	},
 	"ItemEmergencySuppliesBox": {
 		"AutoIgnitionText": "",
@@ -29367,7 +29402,14 @@
 		"UsedIn": [],
 		"Volume": "10L",
 		"prefab": "ItemEvaSuit",
-		"tags": ["HasImage", "HasPrefab", "HasSlot", "HasVolume", "Item", "Suit"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"HasSlot",
+			"HasVolume",
+			"Item",
+			"Suit"
+		]
 	},
 	"ItemExplosive": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -30346,7 +30388,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemFlashlight",
-		"tags": ["HasImage", "HasLogic", "HasMode", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemFlax": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -37907,7 +37956,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemHardBackpack",
-		"tags": ["Backpack", "HasImage", "HasLogic", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"Backpack",
+			"HasImage",
+			"HasLogic",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemHardHat": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -39229,7 +39285,14 @@
 		"UsedIn": [],
 		"Volume": "3L",
 		"prefab": "ItemHardsuitHelmet",
-		"tags": ["HasImage", "HasLogic", "HasPrefab", "HasVolume", "Helmet", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasPrefab",
+			"HasVolume",
+			"Helmet",
+			"Item"
+		]
 	},
 	"ItemHastelloyIngot": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -39781,7 +39844,14 @@
 		"UsedIn": [],
 		"Volume": "3L",
 		"prefab": "ItemIcarusHelmet",
-		"tags": ["HasImage", "HasLogic", "HasPrefab", "HasVolume", "Helmet", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasPrefab",
+			"HasVolume",
+			"Helmet",
+			"Item"
+		]
 	},
 	"ItemIcarusSuit": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -39901,7 +39971,14 @@
 		"UsedIn": [],
 		"Volume": "10L",
 		"prefab": "ItemIcarusSuit",
-		"tags": ["HasImage", "HasPrefab", "HasSlot", "HasVolume", "Item", "Suit"]
+		"tags": [
+			"HasImage",
+			"HasPrefab",
+			"HasSlot",
+			"HasVolume",
+			"Item",
+			"Suit"
+		]
 	},
 	"ItemIce": {
 		"AutoIgnitionText": "",
@@ -62674,7 +62751,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemLaptop",
-		"tags": ["HasChip", "HasImage", "HasLogic", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasChip",
+			"HasImage",
+			"HasLogic",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemLeadIngot": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -63840,7 +63924,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemLiquidVacuum",
-		"tags": ["HasImage", "HasLogic", "HasMode", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemMKIIAngleGrinder": {
 		"AutoIgnitionText": "973 K (700<sup>o</sup>C)",
@@ -64619,7 +64710,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemMKIIMiningDrill",
-		"tags": ["HasImage", "HasLogic", "HasMode", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemMKIIScrewdriver": {
 		"AutoIgnitionText": "973 K (700<sup>o</sup>C)",
@@ -66040,7 +66138,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemMiningDrill",
-		"tags": ["HasImage", "HasLogic", "HasMode", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemMiningDrillHeavy": {
 		"AutoIgnitionText": "973 K (700<sup>o</sup>C)",
@@ -66209,7 +66314,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemMiningDrillHeavy",
-		"tags": ["HasImage", "HasLogic", "HasMode", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemMiningDrillPneumatic": {
 		"AutoIgnitionText": "523 K (250<sup>o</sup>C)",
@@ -67677,7 +67789,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemOreDetector",
-		"tags": ["HasImage", "HasLogic", "HasMode", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemOxite": {
 		"AutoIgnitionText": "",
@@ -70242,7 +70361,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemPlantSampler",
-		"tags": ["HasImage", "HasLogic", "HasMode", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemPlantSwitchGrass": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -75072,7 +75198,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemRemoteDetonator",
-		"tags": ["HasImage", "HasLogic", "HasMode", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemResidentialPackage": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -78731,7 +78864,14 @@
 		"UsedIn": [],
 		"Volume": "3L",
 		"prefab": "ItemSpaceHelmet",
-		"tags": ["HasImage", "HasLogic", "HasPrefab", "HasVolume", "Helmet", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasPrefab",
+			"HasVolume",
+			"Helmet",
+			"Item"
+		]
 	},
 	"ItemSpaceIce": {
 		"AutoIgnitionText": "",
@@ -82687,7 +82827,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemSurvivalBelt",
-		"tags": ["HasChip", "HasImage", "HasLogic", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasChip",
+			"HasImage",
+			"HasLogic",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemTablet": {
 		"AutoIgnitionText": "523 K (250<sup>o</sup>C)",
@@ -83020,7 +83167,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemTerrainManipulator",
-		"tags": ["HasImage", "HasLogic", "HasMode", "HasPrefab", "HasSlot", "Item"]
+		"tags": [
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"HasSlot",
+			"Item"
+		]
 	},
 	"ItemTomato": {
 		"AutoIgnitionText": "1.47 kK (1200<sup>o</sup>C)",
@@ -86080,7 +86234,14 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "ItemWirelessBatteryCellExtraLarge",
-		"tags": ["Battery", "HasImage", "HasLogic", "HasMode", "HasPrefab", "Item"]
+		"tags": [
+			"Battery",
+			"HasImage",
+			"HasLogic",
+			"HasMode",
+			"HasPrefab",
+			"Item"
+		]
 	},
 	"ItemWreckageLargeExtendableRadiator": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -121114,7 +121275,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "PassiveSpeaker",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasLogic", "HasPrefab"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasLogic",
+			"HasPrefab"
+		]
 	},
 	"PipeBenderMod": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -204743,7 +204910,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructurePowerPylonMicrowaveGround",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructurePowerPylonMicrowaveOrbital": {
 		"AutoIgnitionText": "",
@@ -204862,7 +205035,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructurePowerPylonMicrowaveOrbital",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructurePowerPylonTerminus": {
 		"AutoIgnitionText": "",
@@ -204957,7 +205136,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructurePowerPylonTerminus",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructurePowerTransmitter": {
 		"AutoIgnitionText": "573 K (300<sup>o</sup>C)",
@@ -211164,7 +211349,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructureRoboticArmRailCorner",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructureRoboticArmRailCornerStop": {
 		"AutoIgnitionText": "",
@@ -211263,7 +211454,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructureRoboticArmRailCornerStop",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructureRoboticArmRailInnerCorner": {
 		"AutoIgnitionText": "",
@@ -211362,7 +211559,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructureRoboticArmRailInnerCorner",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructureRoboticArmRailOuterCorner": {
 		"AutoIgnitionText": "",
@@ -211461,7 +211664,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructureRoboticArmRailOuterCorner",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructureRoboticArmRailScrewLeft": {
 		"AutoIgnitionText": "",
@@ -211560,7 +211769,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructureRoboticArmRailScrewLeft",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructureRoboticArmRailScrewRight": {
 		"AutoIgnitionText": "",
@@ -211659,7 +211874,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructureRoboticArmRailScrewRight",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructureRoboticArmRailStraight": {
 		"AutoIgnitionText": "",
@@ -211758,7 +211979,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructureRoboticArmRailStraight",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructureRoboticArmRailStraightStop": {
 		"AutoIgnitionText": "",
@@ -211857,7 +212084,13 @@
 		"UsedIn": [],
 		"Volume": null,
 		"prefab": "StructureRoboticArmRailStraightStop",
-		"tags": ["Buildable", "Connectable", "HasImage", "HasPrefab", "Structure"]
+		"tags": [
+			"Buildable",
+			"Connectable",
+			"HasImage",
+			"HasPrefab",
+			"Structure"
+		]
 	},
 	"StructureRocketAvionics": {
 		"AutoIgnitionText": "",
